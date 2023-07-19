@@ -1,5 +1,3 @@
-# Java Concurrency
-
 ### Concurrency
 
 - `동시성. 여러 개를 한 번에 다루는 것`
