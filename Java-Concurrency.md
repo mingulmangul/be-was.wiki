@@ -138,3 +138,4 @@ while ((connection = listenSocket.accept()) != null) {
 [7가지 동시성 모델(스레드와 락)](https://jwher.github.io/posts/concurrency-models-4)<br>
 [Java의 concurrent 패키지 알아보기 (1) Lock을 사용한 동기화](https://zion830.tistory.com/57)<br>
 [Java의 고유 락(intrinsic lock)에 대해](http://happinessoncode.com/2017/10/04/java-intrinsic-lock/)<br>
+[java.util.concurrent 개요 - 그날그날메모 - 티스토리](https://memo-the-day.tistory.com/120)<br>
